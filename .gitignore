@@ -10,7 +10,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
 lib64/
 parts/
 sdist/
@@ -48,3 +47,4 @@ data/*.json
 
 # Conda
 .conda/
+data_collector/data/
